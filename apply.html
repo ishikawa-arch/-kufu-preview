@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<script>if("IntersectionObserver" in window)document.documentElement.classList.add("js")</script>
+<title>応募する — 暮らしの工夫コンテスト 2026</title>
+<meta name="description" content="あなたの工夫を教えてください。どの部門でも、写真1枚と短い説明から応募できます。募集期間は2026年7月20日〜9月30日。低身長症の当事者の方、そのご家族が対象です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/contest.css">
+<style>
+/* 応募の流れ(このページ固有) */
+.flow{
+  display:grid;grid-template-columns:repeat(5,1fr);
+  border-top:1px solid var(--line-strong);border-left:1px solid var(--line);
+  max-width:1000px;
+}
+.flow div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 16px 24px}
+.flow .f-no{
+  font-family:var(--en);font-weight:600;font-size:28px;line-height:1;
+  color:transparent;-webkit-text-stroke:1px rgba(23,21,15,.35);letter-spacing:-.03em;
+  display:block;margin-bottom:12px;
+}
+.flow b{font-family:var(--serif);font-weight:800;font-size:15px;letter-spacing:.05em;display:block;margin-bottom:4px}
+.flow p{font-size:11.5px;line-height:1.8;color:var(--ink-soft);font-weight:500}
+/* 表彰(罫線の列) */
+.awards{border-top:1px solid var(--line-strong);max-width:640px}
+.awards>div{
+  display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;
+  border-bottom:1px solid var(--line);padding:18px 4px;
+}
+.awards .a-name{font-family:var(--serif);font-weight:800;font-size:17px;letter-spacing:.06em}
+.awards .a-name small{font-family:var(--sans);font-weight:500;font-size:11.5px;color:var(--ink-soft);display:block;margin-top:2px;letter-spacing:.08em}
+.awards .a-val{font-family:var(--serif);font-weight:700;font-size:17px}
+.awards .a-val .en{font-family:var(--en)}
+@media (max-width:1020px){
+  .flow{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へ進む</a>
+
+<header class="site">
+  <a class="brand" href="index.html">
+    <span class="brand-mark"></span>
+    <span class="brand-name">暮らしの工夫コンテスト<small>KURASHI NO KUFU CONTEST 2026</small></span>
+  </a>
+  <nav>
+    <a href="apply.html" aria-current="page">応募する</a>
+    <a href="support.html">応援する</a>
+    <a href="partner.html">企業・研究機関の方へ</a>
+    <a href="about.html">開催概要</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+  <a class="head-cta" href="#form">応募フォームへ</a>
+</header>
+
+<main id="main">
+
+<div class="page-hero">
+  <p class="crumb fx">ENTRY — 02</p>
+  <h1 class="fx" style="--d:.12s">あなたの工夫を<br>教えてください</h1>
+  <p class="lede fx" style="--d:.24s">どの部門でも、写真1枚と短い説明から応募できます。
+  特別な工夫でなくても構いません。
+  あなたにとって当たり前の工夫が、誰かの暮らしを豊かにするヒントになるかもしれません。</p>
+</div>
+
+<dl class="strip">
+  <div class="fx"><dt>募集対象</dt><dd>低身長症の当事者の方<small>そのご家族</small></dd></div>
+  <div class="fx"><dt>募集期間</dt><dd><span class="en">2026.7.20 — 9.30</span><small>このページのフォームから</small></dd></div>
+  <div class="fx"><dt>応募に必要なもの</dt><dd>写真1枚と短い説明<small>実物・スケッチは部門により任意</small></dd></div>
+  <div class="fx"><dt>参加費</dt><dd>無料<small>どなたでも気軽に</small></dd></div>
+</dl>
+
+<section class="section" id="bumon">
+  <div class="section-head fx">
+    <h2>募集部門</h2>
+    <p>3つの部門から選べます</p>
+  </div>
+  <div class="card-grid">
+    <div class="card fx">
+      <span class="no">01</span>
+      <h3>写真部門</h3>
+      <span class="en">PHOTOGRAPH — 暮らしの中の工夫を伝える写真</span>
+      <p>応募例: キッチンでの工夫 / 移動の工夫 / 家の中の配置 / 収納の工夫 / 外出時の工夫</p>
+    </div>
+    <div class="card fx">
+      <span class="no">02</span>
+      <h3>アイデア部門</h3>
+      <span class="en">IDEA — こんなものがあったらいいな</span>
+      <p>応募例: こんな道具がほしい / 既製品をこう変えたい / 社会の仕組みをこうしたい / 自分なりの解決方法</p>
+    </div>
+    <div class="card fx">
+      <span class="no">03</span>
+      <h3>道具部門</h3>
+      <span class="en">TOOL — 実際に使っている工夫</span>
+      <p>応募例: 自作の補助具 / 既製品の工夫 / 使いやすく変えた道具 / 生活の相棒になっているもの</p>
+    </div>
+  </div>
+
+  <div class="notice fx" style="margin-top:32px">
+    <h4>アイデア部門・道具部門の方へ 大切なお知らせ</h4>
+    <p>応募作品を会場やインターネットで公開すると、そのアイデアや道具は「公になった発明」として扱われ、<strong>その後にご自身が特許・実用新案・意匠の出願をしても登録できなくなる場合があります。</strong>将来これらの出願をお考えの方は、応募前にご検討いただくか、事務局にご相談ください。(公開から一定期間内の出願なら救済される制度もありますが、期限・手続きの制約があります。<strong>海外での権利化には使えない場合があり、救済は自動ではなく、出願のときにご自身で手続きが必要です。</strong>)</p>
+    <p>なお、応募作品に含まれる権利は応募者に帰属します。企業・研究機関への具体的な橋渡しは、その都度あなたご本人の同意を得てから行います。応募だけで企業への提供や商品化に同意したことにはなりません。</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="section-head fx">
+    <h2>応募の流れ</h2>
+    <p>STEP</p>
+  </div>
+  <div class="flow">
+    <div class="fx"><span class="f-no">01</span><b>応募</b><p>このページのフォームから</p></div>
+    <div class="fx"><span class="f-no">02</span><b>確認</b><p>事務局で内容を確認</p></div>
+    <div class="fx"><span class="f-no">03</span><b>展示</b><p>会場に展示</p></div>
+    <div class="fx"><span class="f-no">04</span><b>投票</b><p>来場者による投票</p></div>
+    <div class="fx"><span class="f-no">05</span><b>発表</b><p>結果発表</p></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="section-head fx">
+    <h2>表彰</h2>
+    <p>投票結果に応じて</p>
+  </div>
+  <div class="awards">
+    <div class="fx"><span class="a-name">最優秀作品賞<small>1本</small></span><span class="a-val"><span class="en">10</span>万円</span></div>
+    <div class="fx"><span class="a-name">優秀作品賞<small>3本</small></span><span class="a-val"><span class="en">5</span>万円</span></div>
+    <div class="fx"><span class="a-name">参加賞<small>ご応募いただいた方に</small></span><span class="a-val"><span class="en">5,000</span>円分のギフトカード</span></div>
+  </div>
+  <p class="hint" style="max-width:52em;margin-top:18px">税務に関するお知らせ: 受け取った賞金・賞品は税法上「一時所得」として扱われる場合があります。他の一時所得と合わせて年間50万円を超える場合など、確定申告が必要になることがあります。詳しくは最寄りの税務署または税理士にご確認ください。</p>
+</section>
+
+<section class="section" style="padding-top:0" id="form">
+  <div class="section-head fx">
+    <h2>応募フォーム</h2>
+    <p>所要 10分ほど / 迷ったら事務局へ 0567-55-8253(担当: 近藤)</p>
+  </div>
+
+  <form class="form-shell fx" id="entry-form" novalidate>
+
+    <!-- 1. 部門 -->
+    <div class="form-sec">
+      <div class="form-sec-head"><span class="f-no">1</span><h3>応募する部門</h3><small>選ぶと下の質問が切り替わります</small></div>
+      <div class="field" id="fld-bumon">
+        <span class="f-label">部門 <span class="req">必須</span></span>
+        <div class="choice row" role="radiogroup" aria-label="応募する部門">
+          <label><input type="radio" name="bumon" value="写真部門">写真部門 — 暮らしの中の工夫を伝える写真</label>
+          <label><input type="radio" name="bumon" value="アイデア部門">アイデア部門 — こんなものがあったらいいな</label>
+          <label><input type="radio" name="bumon" value="道具部門">道具部門 — 実際に使っている工夫</label>
+        </div>
+        <p class="f-error">部門を選んでください(あとから事務局への連絡で変更もできます)</p>
+      </div>
+    </div>
+
+    <!-- 2. 作品 -->
+    <div class="form-sec">
+      <div class="form-sec-head"><span class="f-no">2</span><h3>あなたの作品</h3></div>
+
+      <div class="field" id="fld-title">
+        <label for="title">タイトル <span class="req">必須</span></label>
+        <input type="text" id="title" name="title" maxlength="60" autocomplete="off">
+        <p class="hint">例:「片手で届く、わたしのキッチン」。決まらなければ仮のタイトルでも大丈夫です。</p>
+        <p class="f-error">タイトルを入力してください(仮のタイトルでも大丈夫です)</p>
+      </div>
+
+      <div class="field" id="fld-photos">
+        <span class="f-label">作品の写真 <span class="req" id="photo-req-badge">必須</span></span>
+        <label class="upload" id="upload-box" for="photo-input">
+          <p>ここをタップして写真を選ぶ / パソコンはドラッグ&ドロップもできます</p>
+          <small>JPG・PNG・HEIC(iPhoneの写真)/ 1枚10MBまで・5枚まで</small>
+          <input type="file" id="photo-input" accept="image/jpeg,image/png,image/heic,image/heif,.heic,.heif" multiple>
+        </label>
+        <div class="previews" id="previews"></div>
+        <div class="choice" style="margin-top:10px">
+          <label><input type="checkbox" id="photo-later" name="photo_later">写真はあとで用意して、<b>後日メールで送る</b>(この場ではなくても応募できます)</label>
+        </div>
+        <p class="hint" id="photo-hint"></p>
+        <p class="f-error">写真を選ぶか、「後日メールで送る」を選んでください</p>
+      </div>
+
+      <div class="field" id="fld-q1">
+        <label for="q1" id="q1-label">質問1 <span class="req">必須</span></label>
+        <textarea id="q1" name="q1" maxlength="1000"></textarea>
+        <p class="f-error">こちらの質問にひとことお答えください(短くて大丈夫です)</p>
+      </div>
+      <div class="field" id="fld-q2">
+        <label for="q2" id="q2-label">質問2 <span class="req">必須</span></label>
+        <textarea id="q2" name="q2" maxlength="1000"></textarea>
+        <p class="f-error">こちらの質問にひとことお答えください(短くて大丈夫です)</p>
+      </div>
+      <div class="field" id="fld-q3">
+        <label for="q3" id="q3-label">質問3 <span class="req">必須</span></label>
+        <textarea id="q3" name="q3" maxlength="1000"></textarea>
+        <p class="f-error">こちらの質問にひとことお答えください(短くて大丈夫です)</p>
+      </div>
+
+      <p class="hint">説明を書くときのお願い: 病気が治る・症状がよくなるといった、医薬品や医療機器のような効き目を書く表現はお控えください。<br>
+      将来、特許・実用新案・意匠の出願をお考えの道具・アイデアは、公開で登録できなくなる場合があります。迷ったら事務局にご相談ください。</p>
+    </div>
+
+    <!-- 3. あなたのこと -->
+    <div class="form-sec">
+      <div class="form-sec-head"><span class="f-no">3</span><h3>あなたのこと</h3></div>
+
+      <div class="field" id="fld-name">
+        <label for="name">お名前 <span class="req">必須</span></label>
+        <input type="text" id="name" name="name" autocomplete="name">
+        <p class="f-error">お名前を入力してください</p>
+      </div>
+      <div class="field" id="fld-email">
+        <label for="email">メールアドレス <span class="req">必須</span></label>
+        <input type="email" id="email" name="email" autocomplete="email" inputmode="email">
+        <p class="hint">受付の控えをお送りします。</p>
+        <p class="f-error">メールアドレスをご確認ください(受付の控えをお送りします)</p>
+      </div>
+      <div class="field" id="fld-phone">
+        <label for="phone">電話番号 <span class="opt">任意</span></label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel">
+        <p class="hint">メールが届かない場合の予備の連絡先です。</p>
+      </div>
+      <div class="field" id="fld-applicant-type">
+        <span class="f-label">応募される方 <span class="req">必須</span></span>
+        <div class="choice row" role="radiogroup" aria-label="応募される方">
+          <label><input type="radio" name="applicant_type" value="当事者">当事者(ご本人)</label>
+          <label><input type="radio" name="applicant_type" value="ご家族">ご家族</label>
+        </div>
+        <p class="f-error">どちらかを選んでください</p>
+      </div>
+      <div class="field" id="fld-minor">
+        <span class="f-label">応募される方の年齢 <span class="req">必須</span></span>
+        <div class="choice row" role="radiogroup" aria-label="応募される方の年齢">
+          <label><input type="radio" name="minor" value="18歳以上">18歳以上</label>
+          <label><input type="radio" name="minor" value="18歳未満">18歳未満</label>
+        </div>
+        <p class="f-error">どちらかを選んでください</p>
+      </div>
+      <div class="field" id="fld-thirdparty-q">
+        <span class="f-label">作品(写真)にご本人以外の人が写っていますか? <span class="req">必須</span></span>
+        <div class="choice row" role="radiogroup" aria-label="第三者の写り込み">
+          <label><input type="radio" name="thirdparty" value="いいえ">いいえ</label>
+          <label><input type="radio" name="thirdparty" value="はい">はい(写っている)</label>
+        </div>
+        <p class="f-error">どちらかを選んでください</p>
+      </div>
+    </div>
+
+    <!-- 4. 同意 -->
+    <div class="form-sec">
+      <div class="form-sec-head"><span class="f-no">4</span><h3>同意の確認</h3><small>応募規約・プライバシーポリシー</small></div>
+
+      <p class="hint" style="margin-bottom:16px">応募の前に <a href="terms.html" target="_blank" rel="noopener" style="text-decoration:underline">応募規約</a> と <a href="privacy.html" target="_blank" rel="noopener" style="text-decoration:underline">プライバシーポリシー</a> をご確認ください。</p>
+
+      <div class="field" id="fld-consent-entry">
+        <div class="consent-block">
+          <div class="choice">
+            <label><input type="checkbox" name="consent_entry" value="同意した">応募作品(写真・文章・スケッチ・実物およびその画像)を、本コンテストの運営、会場での展示、審査(来場者による投票)、および活動の記録・報告のために、主催者(株式会社Welloop)が使用することに同意します。</label>
+          </div>
+          <p class="consent-note">※応募作品の著作権はあなたに残ります(主催者に譲り渡すものではありません)。</p>
+        </div>
+        <p class="f-error">応募には、この同意が必要です</p>
+      </div>
+
+      <div class="field" id="fld-consent-original">
+        <div class="consent-block">
+          <div class="choice">
+            <label><input type="checkbox" name="consent_original" value="確認した">応募作品は、私自身が(またはご家族と共に)制作したもので、他の方の権利を侵害していないことを確認しました。</label>
+          </div>
+        </div>
+        <p class="f-error">応募には、この確認が必要です</p>
+      </div>
+
+      <div class="field" id="fld-consent-sensitive">
+        <div class="consent-block">
+          <div class="choice">
+            <label><input type="checkbox" name="consent_sensitive" value="同意した">本コンテストは低身長症の当事者・ご家族を対象とするため、応募にあたり健康・身体に関する情報(法律上「要配慮個人情報」と呼ばれます)を取得します。この取得と、プライバシーポリシーに記載の目的での利用に同意します。</label>
+          </div>
+          <p class="consent-note">※この同意は、あとから撤回できます(撤回の方法とその後の取扱いは、プライバシーポリシー<a href="privacy.html#sec7" target="_blank" rel="noopener" style="text-decoration:underline">「開示・訂正・削除等の請求、同意の撤回」</a>の項をご覧ください)。</p>
+        </div>
+        <p class="f-error">応募には、この同意が必要です</p>
+      </div>
+
+      <div class="field" id="fld-consent-guardian" hidden>
+        <div class="consent-block">
+          <div class="choice">
+            <label><input type="checkbox" name="consent_guardian" value="同意を得ている">応募者が18歳未満の場合は、親権者(保護者)の同意を得たうえで応募しています。</label>
+          </div>
+        </div>
+        <p class="f-error">18歳未満の方の応募には、親権者(保護者)の同意が必要です</p>
+      </div>
+
+      <div class="field" id="fld-consent-thirdparty" hidden>
+        <div class="consent-block">
+          <div class="choice">
+            <label><input type="checkbox" name="consent_thirdparty" value="同意を得ている">作品にご本人以外の人が写っている場合、その方(お子さまの場合は保護者)から、展示・掲載についての同意を得ています。</label>
+          </div>
+        </div>
+        <p class="f-error">写っている方の同意の確認をお願いします</p>
+      </div>
+
+      <p class="consent-lead" style="margin-top:26px">ここから下は任意です。会場の外での公開に同意しなくても、応募・展示・投票に参加できます。</p>
+
+      <div class="field" id="fld-display-name">
+        <span class="f-label">展示・掲載時のお名前の表記 <span class="req">選択</span></span>
+        <div class="choice" role="radiogroup" aria-label="お名前の表記">
+          <label><input type="radio" name="display_name" value="実名で可">実名で可</label>
+          <label><input type="radio" name="display_name" value="ニックネーム・イニシャル">ニックネーム・イニシャル</label>
+          <label><input type="radio" name="display_name" value="匿名">匿名(名前を出さない)</label>
+        </div>
+        <p class="f-error">いずれかを選んでください(あとから変更もできます)</p>
+      </div>
+
+      <div class="field" id="fld-display-nickname" hidden>
+        <label for="display_nickname">表記に使うニックネーム・イニシャル <span class="opt">任意</span></label>
+        <input type="text" id="display_nickname" name="display_nickname" maxlength="30">
+        <p class="hint">空欄の場合は、事務局からご相談のうえ決めます。</p>
+      </div>
+
+      <div class="field" id="fld-publish-outside">
+        <span class="f-label">公式サイト・SNS・印刷物など会場の外での公開掲載 <span class="req">選択</span></span>
+        <div class="choice" role="radiogroup" aria-label="会場の外での公開掲載">
+          <label><input type="radio" name="publish_outside" value="同意する">同意する</label>
+          <label><input type="radio" name="publish_outside" value="会場での展示のみ希望する">会場での展示のみ希望する</label>
+        </div>
+        <p class="f-error">いずれかを選んでください(あとから変更もできます)</p>
+      </div>
+
+      <div class="field" id="fld-face-photo">
+        <span class="f-label">あなたの顔が写る写真の公開(顔写真がある場合) <span class="req">選択</span></span>
+        <div class="choice" role="radiogroup" aria-label="顔が写る写真の公開">
+          <label><input type="radio" name="face_photo" value="同意する">同意する</label>
+          <label><input type="radio" name="face_photo" value="顔が写る写真は使わないでほしい">顔が写る写真は使わないでほしい</label>
+        </div>
+        <p class="f-error">いずれかを選んでください(あとから変更もできます)</p>
+      </div>
+    </div>
+
+    <!-- 5. 送信 -->
+    <div class="submit-row">
+      <div class="form-alert" id="form-alert" role="alert"></div>
+      <div id="turnstile-slot"></div>
+      <button type="submit" class="btn-primary" id="submit-btn">この内容で応募する <span class="arrow">→</span></button>
+      <p class="cta-note">作品に自信がない方、応募を迷っている方も、事務局がサポートします。まずは気軽にご応募ください。</p>
+    </div>
+
+    <!-- 完了画面 -->
+    <div class="done-panel" id="done-panel" tabindex="-1">
+      <h3>ご応募ありがとうございます</h3>
+      <p class="prose" style="max-width:none">応募を受け付けました。事務局が内容を確認したのち、ご連絡いたします。<br>控えのメールをお送りしましたので、届いているかご確認ください。</p>
+      <dl class="receipt" id="receipt"></dl>
+      <p class="hint">メールが届かない場合や、写真を後日送られる場合は、事務局(0567-55-8253・担当: 近藤)までご連絡ください。<br>展示・掲載の範囲(お名前の表記・会場外での公開)は、あとからいつでも変更できます。</p>
+    </div>
+
+  </form>
+</section>
+
+<section class="closing">
+  <h2 class="fx">
+    <small>SUPPORT</small>
+    迷っている方も、<br>事務局がお手伝いします。
+  </h2>
+  <a class="btn-primary fx" style="--d:.15s" href="contact.html">事務局に相談する <span class="arrow">→</span></a>
+</section>
+
+</main>
+
+<footer class="site">
+  <nav class="foot-nav">
+    <a href="apply.html">応募する</a>
+    <a href="support.html">応援する</a>
+    <a href="partner.html">企業・研究機関の方へ</a>
+    <a href="about.html">開催概要</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+  <div class="foot-base">
+    <span>第1回 生活者が生み出した 暮らしの工夫コンテスト — 暮らしの知恵を、社会の知恵へ</span>
+    <span>主催: 株式会社Welloop（担当: 近藤） 0567-55-8253</span>
+  </div>
+</footer>
+
+<script src="assets/js/apply-form.js"></script>
+<script src="assets/js/motion.js" defer></script>
+</body>
+</html>
